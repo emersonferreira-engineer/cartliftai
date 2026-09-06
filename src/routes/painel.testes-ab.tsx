@@ -193,7 +193,7 @@ function TestesAbPage() {
       <PageHeader
         title="Testes A/B de envio"
         description="Alterne dois templates no mesmo ponto da régua e acompanhe clique, resposta e receita por canal."
-        badge="Experimentos"
+        eyebrow="Experimentos"
       />
 
       <section className="grid gap-4 sm:grid-cols-2">

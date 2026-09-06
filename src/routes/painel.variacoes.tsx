@@ -131,7 +131,7 @@ function VariacoesPage() {
       <PageHeader
         title="Variações com IA"
         description="Peça à IA novas versões do mesmo template, compare os ângulos lado a lado e leve a melhor para o teste A/B."
-        badge="Copy assistida"
+        eyebrow="Copy assistida"
       />
 
       <section className="rounded-2xl border border-border bg-card p-5 shadow-sm">
