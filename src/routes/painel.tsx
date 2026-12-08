@@ -5,6 +5,7 @@ import {
   Bell,
   Brain,
   FileText,
+  FlaskConical,
   Globe2,
   LayoutDashboard,
   LogOut,
@@ -17,6 +18,7 @@ import {
   Settings2,
   ShieldCheck,
   ShoppingCart,
+  Sparkles,
   Store,
   X,
 
@@ -37,6 +39,8 @@ const nav = [
   { to: "/painel/carrinhos", label: "Carrinhos abandonados", icon: ShoppingCart },
   { to: "/painel/envios", label: "Histórico de envios", icon: Send },
   { to: "/painel/templates", label: "Editor de templates", icon: PenLine },
+  { to: "/painel/testes-ab", label: "Testes A/B", icon: FlaskConical },
+  { to: "/painel/variacoes", label: "Variações com IA", icon: Sparkles },
 
 
   { to: "/painel/diagnostico", label: "Diagnóstico por IA", icon: Brain },
