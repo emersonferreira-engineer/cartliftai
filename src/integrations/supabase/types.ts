@@ -10,7 +10,7 @@ export type Database = {
   // Allows to automatically instantiate createClient with right options
   // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
   __InternalSupabase: {
-    PostgrestVersion: "14.5"
+    PostgrestVersion: "14.18"
   }
   public: {
     Tables: {
@@ -24,11 +24,12 @@ export type Database = {
           customer_phone: string | null
           external_id: string
           id: string
-          items: Json
+          items: NonNullable<Json>
           status: string
           total: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           abandoned_at?: string
           created_at?: string
@@ -38,7 +39,7 @@ export type Database = {
           customer_phone?: string | null
           external_id: string
           id?: string
-          items?: Json
+          items?: NonNullable<Json>
           status?: string
           total?: number
           updated_at?: string
@@ -52,7 +53,7 @@ export type Database = {
           customer_phone?: string | null
           external_id?: string
           id?: string
-          items?: Json
+          items?: NonNullable<Json>
           status?: string
           total?: number
           updated_at?: string
@@ -70,6 +71,7 @@ export type Database = {
           product_title: string
           variant_title: string | null
         }
+        ComputedFields: never
         Insert: {
           change_type: string
           id?: string
@@ -105,6 +107,7 @@ export type Database = {
           template_id: string | null
           variant: string | null
         }
+        ComputedFields: never
         Insert: {
           cart_external_id?: string | null
           channel: string
@@ -134,21 +137,22 @@ export type Database = {
       shopify_webhook_events: {
         Row: {
           id: string
-          payload: Json
+          payload: NonNullable<Json>
           received_at: string
           shop_domain: string | null
           topic: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
-          payload?: Json
+          payload?: NonNullable<Json>
           received_at?: string
           shop_domain?: string | null
           topic: string
         }
         Update: {
           id?: string
-          payload?: Json
+          payload?: NonNullable<Json>
           received_at?: string
           shop_domain?: string | null
           topic?: string
